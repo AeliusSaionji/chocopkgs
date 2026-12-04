@@ -7,13 +7,13 @@ location on <https://qtpass.org/downloads#Windows>
 and can be verified by doing the following:
 
 1. Download the following 
-  x32: https://github.com/IJHack/QtPass/releases/download/v1.8.4/qtpass-1.8.4.exe
+  x32: https://github.com/IJHack/QtPass/releases/download/v1.8.5/qtpass-1.8.5.exe
 2. Get the checksum using one of the following methods:
   - Using powershell function 'Get-FileHash'
   - Use chocolatey utility 'checksum.exe'
 3. The checksums should match the following:
 
   checksumType: sha256
-  checksum32: 6037EBDBDB41507F0786A6D8646A098248487B03BB27893EEF0C0A47856F514C
+  checksum32: C9AB5B451D650C2A8A03B0B6FA6CB677A46A93390743CE6A178D1D29F2860C46
 
 The file 'LICENSE.txt' has been obtained from <https://github.com/IJHack/QtPass/blob/master/LICENSE>
