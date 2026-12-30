@@ -3,7 +3,7 @@ Verification is intended to assist the Chocolatey moderators and community
 in verifying that this package's contents are trustworthy.
 
 Upstream URLs
-  x64: https://github.com/obsproject/obs-studio/releases/download/33.0.3/OBS-Studio-33.0.3-Windows-arm64.zip
+  x64: https://github.com/obsproject/obs-studio/releases/download/33.1.0/OBS-Studio-33.1.0-Windows-arm64.zip
 Checksums of embedded binaries
   checksumtype: sha256
-  checksum64: BE4796536A182F2C04C719B6EDD7AA704EA4C083D5E511913D380CCFEA00FACF
+  checksum64: 3A026C3446782092F916FEEDEBADBE3304A9615A66F178C57E818085E6854B09
